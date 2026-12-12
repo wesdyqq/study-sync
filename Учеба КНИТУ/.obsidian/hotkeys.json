@@ -1,0 +1,11 @@
+{
+  "control-characters:toggle": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "F8"
+    }
+  ]
+}

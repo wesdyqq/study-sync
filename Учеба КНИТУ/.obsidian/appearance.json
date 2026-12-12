@@ -3,7 +3,8 @@
   "theme": "moonstone",
   "enabledCssSnippets": [
     "noctalia",
-    "mermaid-center"
+    "mermaid-center",
+    "paragraph"
   ],
   "showRibbon": true
 }
